@@ -14,3 +14,4 @@ This is a simple Django project created as part of a class exercise.
    ```bash
    git clone https://github.com/AmyMusyoka/Amy.git
    cd YOUR-REPO
+
